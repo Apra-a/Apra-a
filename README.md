@@ -14,3 +14,19 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+Full Stack Developer | Backend Developer @Cognizant
+-I'm a Full stack Developer with a passion for building scalable backends, intutive frontends, and applications that solve real-world problems.
+<br>
+My Tech Toolbox
+- Frontend : React.js, Tailwind CSS, Stream lit.
+- Backend: ASP .NET, Python, REST APIs.
+- Databse: SQL Server
+- Tools: Git, GitHub, VS Code
+
+I have also worked with ML models like:
+- YOLOv11, MiDas, GNNs (generative Neural Networks)
+
+<h3> Let's Connect!</h3>
+<br>
+LinkedIn: www.linkedin.com/in/apraaaa <br>
+Email.com : aprajithavs@gmail.com
